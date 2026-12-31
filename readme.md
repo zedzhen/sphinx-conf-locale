@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This project should continue to work, but it is no longer supported. If you want to take over its maintenance, please write to pypi at zedzhen.ru or create an issue in another repository.
+
+
 Adds internationalization 'conf.py' for sphinx
 
 ## Install
